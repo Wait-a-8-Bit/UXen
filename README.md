@@ -8,7 +8,9 @@ Praktische UX-Bausteine und UX-Wissen auf Deutsch, zum direkten Übernehmen: Che
 ## Inhalt
 
 <!-- INHALT:START -->
-Der erste Beitrag erscheint am 16.12.2026.
+### [Checklisten](checklisten/)
+
+- [WCAG 2.2: neue Kriterien der Stufen A und AA prüfen](checklisten/wcag-2-2-neue-kriterien.md) – sechs neue Erfolgskriterien mit Prüffragen und Codebeispielen
 <!-- INHALT:END -->
 
 ## Lizenz
