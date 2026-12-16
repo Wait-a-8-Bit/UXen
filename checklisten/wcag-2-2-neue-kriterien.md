@@ -20,7 +20,7 @@ Neu sind außerdem drei Kriterien der Stufe AAA (2.4.12, 2.4.13, 3.3.9), die hie
 html { scroll-padding-block: 5rem 4rem; }
 ```
 
-Selbst geöffnete Inhalte dürfen den Fokus verdecken, wenn er sich ohne Weiterspringen wieder freilegen lässt. Technik C43, typischer Fehler F110. Erfahrungswert: auch mit vergrößerter Schrift prüfen, weil die Leisten dann höher werden können.
+Ein Cookie-Banner fällt durch, wenn es das fokussierte Element ganz verdeckt. Selbst geöffnete Inhalte dürfen das, wenn sich das Element ohne Weiterspringen wieder freilegen lässt, etwa mit Escape oder durch Scrollen. Auf allen Bildschirmbreiten prüfen. Technik C43, typischer Fehler F110.
 
 ## 2.5.7 Ziehbewegungen – Dragging Movements, AA
 
@@ -53,7 +53,7 @@ Selbst geöffnete Inhalte dürfen den Fokus verdecken, wenn er sich ohne Weiters
 </script>
 ```
 
-Ausnahmen: Das Ziehen ist unverzichtbar, oder der Browser gibt die Funktion unverändert vor. Technik G219, typischer Fehler F108.
+Eine reine Tastatur-Alternative reicht nicht, es braucht etwas Anklickbares. Bei Reglern genügt ein Klick auf die Schiene oder ein Zahlenfeld daneben. Ausnahmen: Das Ziehen ist unverzichtbar, oder der Browser gibt die Funktion unverändert vor, etwa beim Scrollen. Technik G219, typischer Fehler F108.
 
 ## 2.5.8 Zielgröße – Target Size (Minimum), AA
 
@@ -70,7 +70,7 @@ console.table([...document.querySelectorAll(auswahl)]
     breite: r.width.toFixed(1), hoehe: r.height.toFixed(1) })));
 ```
 
-Treffer von Hand bewerten. Weitere Ausnahmen: gleichwertiges, ausreichend großes Bedienelement auf derselben Seite, Ziel im Fließtext, unveränderte Browser-Darstellung, unverzichtbare oder rechtlich vorgeschriebene Darstellung.
+Treffer von Hand bewerten. Innenabstand (`padding`) zählt zur Fläche, Zoomen gleicht zu kleine Ziele nicht aus. Weitere Ausnahmen: gleichwertiges, ausreichend großes Bedienelement auf derselben Seite, Ziel im Fließtext, unveränderte Browser-Darstellung, unverzichtbare oder rechtlich vorgeschriebene Darstellung. Technik C42.
 
 ## 3.2.6 Einheitlich platzierte Hilfe – Consistent Help, A
 
@@ -83,7 +83,7 @@ Treffer von Hand bewerten. Weitere Ausnahmen: gleichwertiges, ausreichend große
 </nav>
 ```
 
-Das Kriterium greift nur, wenn es Hilfe gibt und sie sich auf mehreren Seiten wiederholt. Technik G220.
+Das Kriterium verlangt keine Hilfe. Es greift nur, wenn es sie gibt und sie sich auf mehreren Seiten wiederholt. Ein Link zur Hilfeseite genügt. Verglichen wird bei gleicher Zoomstufe und Ausrichtung. Technik G220.
 
 ## 3.3.7 Doppelte Eingaben – Redundant Entry, A
 
@@ -99,7 +99,7 @@ Das Kriterium greift nur, wenn es Hilfe gibt und sie sich auf mehreren Seiten wi
 </fieldset>
 ```
 
-Ausnahmen: Die erneute Eingabe ist unverzichtbar, dient der Sicherheit, oder die frühere Angabe gilt nicht mehr. Technik G221.
+Das automatische Ausfüllen des Browsers reicht nicht, die Website muss die Angaben selbst bereitstellen. Über eine beendete Sitzung hinaus muss nichts gespeichert werden. Ausnahmen: Die erneute Eingabe ist unverzichtbar, dient der Sicherheit, oder die frühere Angabe gilt nicht mehr. Technik G221.
 
 ## 3.3.8 Barrierefreie Anmeldung – Accessible Authentication (Minimum), AA
 
@@ -116,11 +116,12 @@ Ausnahmen: Die erneute Eingabe ist unverzichtbar, dient der Sicherheit, oder die
 </form>
 ```
 
-Ebenfalls zulässig: ein anderer Anmeldeweg ohne Denkaufgabe, etwa ein Link per E-Mail (G218). Auf Stufe AA ist es auch erlaubt, Objekte oder selbst hinterlegte Bilder erkennen zu lassen. Technik H100, typischer Fehler F109.
+Das gilt auch für das Zurücksetzen des Passworts, nicht aber für das Anlegen eines Kontos. Name, E-Mail-Adresse und Telefonnummer zählen nicht als Gedächtnisaufgabe. Ebenfalls zulässig: ein Anmeldeweg ohne Denkaufgabe, etwa ein Link per E-Mail (G218), und auf Stufe AA das Erkennen von Objekten oder selbst hinterlegten Bildern. Ein CAPTCHA mit Text zum Abtippen ist davon nicht gedeckt. Technik H100, typischer Fehler F109.
 
 ## Quellen
 
 - [W3C WAI: What's New in WCAG 2.2](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/), abgerufen am 16.12.2026
+- W3C WAI, Erläuterungen zu den Kriterien: [2.4.11](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html), [2.5.7](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html), [2.5.8](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html), [3.2.6](https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html), [3.3.7](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html), [3.3.8](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html), abgerufen am 16.12.2026
 - [W3C: Web Content Accessibility Guidelines (WCAG) 2.2, Empfehlung vom 12.12.2024](https://www.w3.org/TR/WCAG22/), abgerufen am 16.12.2026
 - [W3C WAI: WCAG 2.2 Techniques Change Log](https://www.w3.org/WAI/WCAG22/Techniques/changelog.html), abgerufen am 16.12.2026
 
