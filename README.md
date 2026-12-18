@@ -15,6 +15,10 @@ Praktische UX-Bausteine und UX-Wissen auf Deutsch, zum direkten Übernehmen: Che
 ### [Checklisten](checklisten/)
 
 - [WCAG 2.2: neue Kriterien der Stufen A und AA prüfen](checklisten/wcag-2-2-neue-kriterien.md) – sechs neue Erfolgskriterien mit Prüffragen und Codebeispielen
+
+### [Vorlagen](vorlagen/)
+
+- [Usability-Testplan zum Ausfüllen](vorlagen/usability-testplan.md) – Vorlage für moderierte Tests mit Hinweisen zu Teilnehmerzahl, Aufgaben und Ablauf
 <!-- INHALT:END -->
 
 ## Lizenz
