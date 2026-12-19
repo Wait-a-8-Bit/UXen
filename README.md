@@ -12,6 +12,10 @@ Praktische UX-Bausteine und UX-Wissen auf Deutsch, zum direkten Übernehmen: Che
 
 - [BFSG: Gilt das Gesetz für meine Website?](recht-und-normen/bfsg-websites-und-shops.md) – Einordnung in drei Fragen, Folgen für die Gestaltung und Vorlage für die Pflichtangaben
 
+### [Methoden](methoden/)
+
+- [Cognitive Walkthrough: Erlernbarkeit ohne Testpersonen prüfen](methoden/cognitive-walkthrough.md) – Ablauf in acht Schritten, vier Prüffragen, Protokollvorlage und Beispiel
+
 ### [Checklisten](checklisten/)
 
 - [WCAG 2.2: neue Kriterien der Stufen A und AA prüfen](checklisten/wcag-2-2-neue-kriterien.md) – sechs neue Erfolgskriterien mit Prüffragen und Codebeispielen
